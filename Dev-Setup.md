@@ -9,7 +9,7 @@
   This will install the necessary docker software.
 
 3. Start your docker services from within your VM  
-    `cd ./dev_nodes/`  
+    `cd ./dev-nodes/`  
     `docker-compose up -d`
 
 
