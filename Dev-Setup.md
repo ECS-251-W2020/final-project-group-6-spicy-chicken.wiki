@@ -5,7 +5,7 @@
     `git clone https://github.com/ECS-251-W2020/final-project-group-6-spicy-chicken`
 
 2. Then provision it with the right software.  
-     `sh ./dev_nodes/vm_provision.sh`  
+     `sh ./dev-nodes/vm_provision.sh`  
   This will install the necessary docker software.
 
 3. Start your docker services from within your VM  
