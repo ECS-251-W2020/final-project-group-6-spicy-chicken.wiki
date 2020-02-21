@@ -12,6 +12,11 @@ place to store ideas and info related to project.
 * One Entire Miners+Bootnode+monitor+more setup: https://github.com/javahippie/geth-dev  
 * Another network setup guide: https://medium.com/@s_van_laar/deploy-a-private-ipfs-network-on-ubuntu-in-5-steps-5aad95f7261b
 
+## WebUI setup guide:
+* Install npm and node (should be installed by default)
+* Run `yarn install` in the directory
+* That should be it, hopefully. (ping Yue for more details)
+
 # Roadmap:
 
 * Add ability to add pictures
