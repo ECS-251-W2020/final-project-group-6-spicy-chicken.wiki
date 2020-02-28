@@ -6,6 +6,9 @@ place to store ideas and info related to project.
 * Docker setup: https://get.docker.com/  
 * Famous Chickens: https://www.thehappychickencoop.com/147-chicken-names/  
 
+## Auth:  
+* Google OAuth2: https://developers.google.com/identity/protocols/OAuth2  
+
 ## Ethereum setup guides:
 * Private network tutorial: https://geth.ethereum.org/getting-started/private-net  
 * Official Ethereum Docker: https://hub.docker.com/r/ethereum/client-go/
