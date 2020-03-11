@@ -14,6 +14,7 @@ place to store ideas and info related to project.
 * Official Ethereum Docker: https://hub.docker.com/r/ethereum/client-go/
 * One Entire Miners+Bootnode+monitor+more setup: https://github.com/javahippie/geth-dev  
 * Another network setup guide: https://medium.com/@s_van_laar/deploy-a-private-ipfs-network-on-ubuntu-in-5-steps-5aad95f7261b
+* Speedy Private Ethereum: https://medium.com/cybermiles/running-a-quick-ethereum-private-network-for-experimentation-and-testing-6b1c23605bce
 
 ## WebUI setup guide:
 * Install npm and node (should be installed by default)
